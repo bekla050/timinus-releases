@@ -3,6 +3,15 @@
     <channel>
         <title>Timinus</title>
         <item>
+            <title>Version 0.4.6</title>
+            <pubDate>Thu, 26 Nov 2026 15:42:11 +0000</pubDate>
+            <sparkle:version>164</sparkle:version>
+            <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[Schnellfenster und neuer Eintrag: „Neu anlegen“ steht über den Suchtreffern, ⌘↩ legt ein neues Thema an, auch wenn der Name schon zu einem Thema passt. Menüleiste: Der Punkt blinkt bei laufender Erfassung im Sekundentakt und braucht dadurch kaum noch Rechenzeit. Die Rückfrage beim Löschen nennt bei Zeitstücken über Mitternacht beide Tage. Die Timer-Karte zeichnet sich wieder vollständig.]]></description>
+            <enclosure url="https://github.com/bekla050/timinus-releases/releases/download/v0.4.6/Timinus-0.4.6.dmg" type="application/octet-stream" sparkle:edSignature="TaXBAeEHD64zR0wWOl9DIuPu1bwAm9ri6+/5WmQMKS8Fjx4iVLgIz17fgWS8eURuXa6c8TKucm2pL8HquDWPAg==" length="8745845"/>
+        </item>
+        <item>
             <title>Version 0.4.5</title>
             <pubDate>Fri, 20 Nov 2026 19:53:50 +0000</pubDate>
             <sparkle:version>156</sparkle:version>
