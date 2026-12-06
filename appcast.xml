@@ -3,6 +3,15 @@
     <channel>
         <title>Timinus</title>
         <item>
+            <title>Version 0.7.0</title>
+            <pubDate>Sun, 06 Dec 2026 15:30:31 +0000</pubDate>
+            <sparkle:version>218</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[Zeitabgleich einrichten: claude und Arbeitsordner über den normalen Dialog wählen, Projekt je Kunde aus den Projektordnern, Prüfanzeige an jedem Feld. Claude kann die Einrichtung über MCP übernehmen (get_reconciliation_setup, set_reconciliation_setup); claude-Pfad und Arbeitsordner bleiben Vorschläge, bis du sie in den Einstellungen übernimmst. Offene Claude-Sitzungen sehen die neuen Werkzeuge erst nach einem Neustart.]]></description>
+            <enclosure url="https://github.com/bekla050/timinus-releases/releases/download/v0.7.0/Timinus-0.7.0.dmg" type="application/octet-stream" sparkle:edSignature="ecs4nE3UVhGiSg6GECSpCx+YhIaYZs4glSDrP8GGk8qIDpilgFMKdVXVc5AvIy5DfAVd/YCvpoe11x/nSP8MBg==" length="9881664"/>
+        </item>
+        <item>
             <title>Version 0.6.0</title>
             <pubDate>Sun, 06 Dec 2026 09:44:22 +0000</pubDate>
             <sparkle:version>200</sparkle:version>
