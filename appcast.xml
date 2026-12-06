@@ -3,6 +3,15 @@
     <channel>
         <title>Timinus</title>
         <item>
+            <title>Version 0.6.0</title>
+            <pubDate>Sun, 06 Dec 2026 09:44:22 +0000</pubDate>
+            <sparkle:version>200</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[Neu: Zeitabgleich mit überarbeiteter Oberfläche. Alle Aktionen stehen in der Toolbar; der Lauf zeigt Fortschrittsbalken, Schritte und verstrichene Zeit. Beschreibung, Frage und Notiz der gewählten Zeile stehen rechts im Inspektor. „Abgleich starten …“ fragt nach Kunde und Zeitraum, auch aus dem Detailfenster. Die Dauer je Zeile ist im 15-Minuten-Raster einstellbar; 0 heißt erledigt: nicht buchen und nicht wieder vorlegen. Hinweis: Nach dem Update bereits laufende Claude-Sitzungen neu starten, damit der Timinus-Server die aktualisierte Datenbank liest.]]></description>
+            <enclosure url="https://github.com/bekla050/timinus-releases/releases/download/v0.6.0/Timinus-0.6.0.dmg" type="application/octet-stream" sparkle:edSignature="bZh2W1GFpZmFXd+iy7qlJOJSKSmcIvsnAbml4DoET6lxaJriTRqioxBrqG6WB64J9bUHj4CujEmVWYUZa4B5Aw==" length="9741124"/>
+        </item>
+        <item>
             <title>Version 0.5.0</title>
             <pubDate>Wed, 02 Dec 2026 21:12:52 +0000</pubDate>
             <sparkle:version>177</sparkle:version>
