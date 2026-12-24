@@ -3,6 +3,15 @@
     <channel>
         <title>Timinus</title>
         <item>
+            <title>Version 0.8.0</title>
+            <pubDate>Thu, 24 Dec 2026 10:20:25 +0000</pubDate>
+            <sparkle:version>225</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[Schnellfenster: ⌘E benennt jetzt auch Suchtreffer um, ⌘C kopiert den Namen des markierten Themas. ⇧⌘↩ nimmt ein Thema als Vorlage für ein neues; ein Jira-Key im Namen ist dabei schon markiert und lässt sich direkt ersetzen. Detailfenster: öffnet oben beim neuesten Eintrag, das Thema ist aufgeklappt und das letzte Zeitstück markiert; Suche und Filter sind beim Öffnen zurückgesetzt.]]></description>
+            <enclosure url="https://github.com/bekla050/timinus-releases/releases/download/v0.8.0/Timinus-0.8.0.dmg" type="application/octet-stream" sparkle:edSignature="e6FjDqHyJXwQ1u8Krvn1ZRXQfqmZU6lcRRZXL68qruIJoH4g+aHoGcfwRSj8yMA9UUYRyeBjzrfG+DK8Jz0gDw==" length="9905782"/>
+        </item>
+        <item>
             <title>Version 0.7.1</title>
             <pubDate>Sun, 06 Dec 2026 18:57:26 +0000</pubDate>
             <sparkle:version>219</sparkle:version>
